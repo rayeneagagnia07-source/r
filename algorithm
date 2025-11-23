@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    string name;
+    int age;
+    float height;
+    char grade;
+
+    cout << "Enter your name: ";
+    getline(cin, name);
+
+    cout << "Enter your age: ";
+    cin >> age;
+
+    cout << "Enter your height: ";
+    cin >> height;
+
+    cout << "Enter your grade: ";
+    cin >> grade;
+
+    cout << "\n--- OUTPUT ---\n";
+    cout << "Name: " << name << endl;
+    cout << "Age: " << age << endl;
+    cout << "Height: " << height << endl;
+    cout << "Grade: " << grade;
+
+    return 0;
+}
